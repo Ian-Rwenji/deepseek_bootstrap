@@ -1,0 +1,163 @@
+<!doctype html>
+<head>
+    <link rel="stylesheet" href="static/css/bootstrap.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home</title
+</head>
+<body>
+
+<!--start of navigation-->
+<nav class="navbar navbar-expand-lg bg-danger">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">DeepSeek</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Courses
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Reactjs</a></li>
+                        <li><a class="dropdown-item" href="#">Data Science</a></li>
+                        <li><a class="dropdown-item" href="#">Machine Learning</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!--end of navigation-->
+
+<!--start of carousel-->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="static/css/images/coding.jpeg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="static/css/images/comp.jpeg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="static/css/images/python.jpeg" class="d-block w-100" alt="...">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+<!--end of carousel-->
+
+<div class="container-fluid bg-info p-5 text-danger text-center">
+    <h1>Welcome to Bootstrap</h1>
+</div>
+<div class="container-fluid mt-3 text-primary-emphasis border-3 ">
+    <div class="row">
+        <div class="col-4 bg-info border border-black">
+
+            <h2>Column One</h2>
+            <img src="static/css/images/iam.jpeg" class="img-fluid rounded" alt="">
+            <p>Lorem ipsum is our Logo. we would love to share with you this life together. One Love my people</p>
+
+        </div>
+        <div class="col-4 bg-success border border-black">
+            <h2>Column Two</h2>
+            <img src="static/css/images/kca.jpeg" class="img-fluid rounded" alt="yu">
+            <p>Lorem is our logo my people . We live in a unified nation. Welcome to Kenya. The Land of the
+                greats</p>
+        </div>
+
+        <div class="col-4 bg-dark-subtle border border-black">
+            <h2>Column 3</h2>
+            <img src="static/css/images/text.jpeg" class="img-fluid rounded" alt="yu">
+            <p>Lorem greats of the greats. More people come to Kenya every single day. We love our Mother land
+                Nation. we love you all bana</p>
+        </div>
+
+    </div>
+
+</div>
+<!--start of card-->
+<div class="container">
+    <h1>Welcome to Safaricom</h1>
+    <h2>Voice</h2>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-3">
+            <div class="card" style="width: 18rem;">
+                <img src="static/css/images/saf.jpeg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Tariffs</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                        the card’s content.</p>
+                    <a href="#" class="btn btn-primary">Explore Tariffs</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-3">
+            <div class="card" style="width: 18rem;">
+                <img src="static/css/images/mum.jpeg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Safaricom VoLTE</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                        the card’s content.</p>
+                    <a href="#" class="btn btn-primary">Find Out More</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-3">
+            <div class="card" style="width: 18rem;">
+                <img src="static/css/images/dad.jpeg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Reverse Call</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                        the card’s content.</p>
+                    <a href="#" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!--end of card-->
+
+</div>
+
+
+
+
+<script src="static/css/js/bootstrap.bundle.js/"></script>
+</body>
